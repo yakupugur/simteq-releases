@@ -1,0 +1,11 @@
+# SimTeq Telemetri Profili - EA SPORTS F1 25
+Protocol=UDP
+Port=20777
+Speed=460
+Overall=100
+Pitch=125
+Roll=125
+Heave=105
+Surge=130
+Sway=130
+Smooth=14
